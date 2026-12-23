@@ -5,18 +5,11 @@
 "noOfPackages" : 2,
 "packages" : [
    {
-       "coreApp" : "0.0.0",
+       "coreApp" : "1.3.3",
        "coreBootloader" : "0.0.0",
-       "companionApp" : "5.0.5",
+       "companionApp" : "1.2.2",
        "companionBootloader" : "0.0.0",
        "filename" :  "Tirex_MGM_7K4W_WMU_OTA_0_0_0_0_0_0_5_0_5.bin"
    },
-   {
-       "coreApp" : "1.3.1",
-       "coreBootloader" : "0.0.0",
-       "companionApp" : "1.2.1",
-       "companionBootloader" : "0.0.0",
-       "filename" :  "Tirex_MGM_7K4W_WMU_OTA_1_3_1_0_0_0_1_2_1.bin"
-   }
-]
+ ]
 }
